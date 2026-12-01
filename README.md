@@ -4,6 +4,8 @@
 
 # Ahmed Elkhateeb
 
+[![Typing introduction: Ahmed Elkhateeb, Computer and Software Engineer](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I%27m+Ahmed+Elkhateeb;Computer+%26+Software+Engineer;Software+%7C+AI+Education+%7C+IT+Systems;Turning+ideas+into+real+solutions)](https://ahmedelkhateeb-tech.vercel.app/)
+
 **Computer & Software Engineer**  
 Software · Web · AI Education · IT Systems
 
@@ -55,6 +57,12 @@ Ahmed works in Arabic and English. His portfolio lists CCNA, IT Essentials and I
 - **Light and dark themes**, responsive layouts and reduced-motion considerations.
 - An editorial visual language with portrait photography, subtle motion and interactive details.
 - Built with **Next.js 16**, **React 19**, **TypeScript**, **Tailwind CSS 4** and **Motion**.
+
+## Keep building
+
+![Animated snake moving through a decorative green contribution-style grid](docs/contribution-snake.gif)
+
+*An illustrated contribution-style animation; the squares do not represent actual GitHub activity.*
 
 ## Contact card
 
