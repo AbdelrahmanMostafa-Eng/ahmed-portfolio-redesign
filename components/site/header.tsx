@@ -10,7 +10,7 @@ import { nav, hero, person, contact, waLink } from "@/lib/content"
 import { LanguageSwitch, useLanguage } from "@/components/language-provider"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { Monogram, WhatsAppIcon } from "@/components/brand/icons"
-import { RollText } from "@/components/ui/premium"
+import { DecodeText } from "@/components/ui/premium"
 
 const EASE = [0.16, 1, 0.3, 1] as const
 
@@ -89,7 +89,7 @@ export function Header() {
                   aria-current={isActive(item.href) ? "page" : undefined}
                   className={cn("group text-sm transition-colors hover:text-foreground", isActive(item.href) ? "text-foreground" : "text-muted-foreground")}
                 >
-                  <RollText>{l(item.label)}</RollText>
+                  <DecodeText>{l(item.label)}</DecodeText>
                   <span className="ms-1 font-mono text-[11px] opacity-50">({item.n})</span>
                 </Link>
               ))}
@@ -98,7 +98,7 @@ export function Header() {
               <LanguageSwitch />
               <ThemeToggle />
               <Link href="/contact" className="group ms-2 inline-flex items-center justify-center rounded-full bg-foreground px-5 py-2.5 text-sm font-medium text-background transition-[opacity,transform] duration-300 hover:opacity-90 active:scale-[0.98]">
-                <RollText>{l(hero.primary)}</RollText>
+                <DecodeText>{l(hero.primary)}</DecodeText>
               </Link>
             </div>
             <button

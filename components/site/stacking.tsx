@@ -8,6 +8,7 @@ import { PixelAnim, type PixelScene } from "./pixel-anim"
 import { useLanguage } from "@/components/language-provider"
 import { disciplines, disciplinesHead, disciplineFilters } from "@/lib/content"
 import { cn } from "@/lib/utils"
+import { DecodeText } from "@/components/ui/premium"
 
 const STICKY_TOP = 96
 const STICKY_STEP = 16
@@ -106,7 +107,7 @@ export function StackingDisciplines() {
                       ))}
                     </ul>
                     <span className="ms-auto inline-flex items-center gap-1 text-sm text-foreground/70 transition-colors group-hover:text-foreground">
-                      {l(disciplinesHead.discuss)} <ArrowUpRight className="size-4 rtl:-scale-x-100" />
+                      <DecodeText>{l(disciplinesHead.discuss)}</DecodeText> <ArrowUpRight className="size-4 rtl:-scale-x-100" />
                     </span>
                   </div>
                 </div>

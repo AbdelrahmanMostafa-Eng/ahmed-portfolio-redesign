@@ -6,6 +6,7 @@ import { Wordmark } from "./header"
 import { GitHubIcon, WhatsAppIcon } from "@/components/brand/icons"
 import { useLanguage } from "@/components/language-provider"
 import { Reveal } from "@/components/ui/reveal"
+import { DecodeText } from "@/components/ui/premium"
 import { contact, disciplines, footer, nav, person, waLink } from "@/lib/content"
 
 export function SocialLinks({ className = "" }: { className?: string }) {
@@ -62,8 +63,8 @@ export function Footer() {
             <ul className="space-y-3">
               {[{ href: "/", label: footer.home }, ...nav].map((item) => (
                 <li key={item.href}>
-                  <Link href={item.href} className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-                    {l(item.label)}
+                  <Link href={item.href} className="group text-sm text-muted-foreground transition-colors hover:text-foreground">
+                    <DecodeText>{l(item.label)}</DecodeText>
                   </Link>
                 </li>
               ))}
@@ -75,8 +76,8 @@ export function Footer() {
             <ul className="space-y-3">
               {disciplines.map((d) => (
                 <li key={d.id}>
-                  <Link href={`/projects#${d.id}`} className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-                    {l(d.title)}
+                  <Link href={`/projects#${d.id}`} className="group text-sm text-muted-foreground transition-colors hover:text-foreground">
+                    <DecodeText>{l(d.title)}</DecodeText>
                   </Link>
                 </li>
               ))}

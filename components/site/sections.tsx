@@ -26,7 +26,7 @@ import { PixelAnim, type PixelScene } from "./pixel-anim"
 import { StackingDisciplines } from "./stacking"
 import { FaqList } from "./faq"
 import { Reveal } from "@/components/ui/reveal"
-import { CountUp, Parallax, RollText } from "@/components/ui/premium"
+import { CountUp, Parallax, DecodeText } from "@/components/ui/premium"
 import { SpotlightCard } from "@/components/ui/card"
 import { Tag } from "@/components/ui/tag"
 import { GitHubIcon, WhatsAppIcon } from "@/components/brand/icons"
@@ -135,11 +135,11 @@ export function Hero({ portrait }: { portrait?: string }) {
           <p className="mt-8 max-w-xl text-lg leading-relaxed text-muted-foreground">{l(hero.subtitle)}</p>
           <div className="mt-10 flex flex-wrap items-center gap-3">
             <Link href="/contact" className={primaryBtn}>
-              <RollText>{l(hero.primary)}</RollText>
+              <DecodeText>{l(hero.primary)}</DecodeText>
               <ArrowUpRight className="size-4 transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" />
             </Link>
             <Link href="/projects" className="group inline-flex items-center gap-2 px-6 py-4 text-base font-medium text-brand-600 transition-colors hover:text-brand-800 dark:text-brand-300 dark:hover:text-brand-200">
-              <RollText>{l(hero.secondary)}</RollText>
+              <DecodeText>{l(hero.secondary)}</DecodeText>
               <ArrowRight className="size-4 transition-transform duration-500 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
             </Link>
           </div>
@@ -273,7 +273,7 @@ export function DisciplinesSection() {
       <SectionHead anim="network" tag={disciplinesHead.tag} title={disciplinesHead.title} description={disciplinesHead.description} />
       <StackingDisciplines />
       <Link href="/projects" className={cn(textLink, "mt-6")}>
-        {l(disciplinesHead.all)} <ArrowRight className="size-4 rtl:-scale-x-100" />
+        <DecodeText>{l(disciplinesHead.all)}</DecodeText> <ArrowRight className="size-4 transition-transform duration-500 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
       </Link>
     </Section>
   )
@@ -403,7 +403,7 @@ export function ChoiceSection({ matrix }: { matrix?: string }) {
             href="/contact"
             className="group mt-10 inline-flex items-center justify-center gap-2 rounded-full bg-[#f5f4f0] px-7 py-3.5 text-sm font-medium text-[#111] transition-[opacity,transform] duration-300 hover:opacity-90 active:scale-[0.98]"
           >
-            <RollText>{l(choice.cta)}</RollText>
+            <DecodeText>{l(choice.cta)}</DecodeText>
             <ArrowUpRight className="size-4 transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" />
           </Link>
         </div>
@@ -535,7 +535,7 @@ export function ExperienceSection({ ict }: { ict?: string }) {
           </SectionTitle>
           <p className="mt-6 max-w-sm text-sm leading-relaxed text-muted-foreground">{l(experienceHead.description)}</p>
           <Link href="/workbench" className={cn(textLink, "mt-8")}>
-            {l(experienceHead.full)} <ArrowRight className="size-4 rtl:-scale-x-100" />
+            <DecodeText>{l(experienceHead.full)}</DecodeText> <ArrowRight className="size-4 transition-transform duration-500 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
           </Link>
         </div>
         <CareerLog />
@@ -646,7 +646,7 @@ export function ChannelCards({ large }: { large?: boolean }) {
                   <Icon className="size-4" />
                 </span>
                 <span className="inline-flex items-center gap-1 text-xs text-muted-foreground transition-colors group-hover:text-foreground">
-                  {l(c.action)} <ArrowUpRight className="size-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" />
+                  <DecodeText>{l(c.action)}</DecodeText> <ArrowUpRight className="size-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" />
                 </span>
               </span>
               <span>
@@ -708,11 +708,11 @@ export function CtaBand() {
         <p className="mx-auto mt-6 max-w-md text-sm leading-relaxed text-muted-foreground">{l(cta.description)}</p>
         <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Link href="/contact" className={primaryBtn}>
-            <RollText>{l(cta.primary)}</RollText>
+            <DecodeText>{l(cta.primary)}</DecodeText>
             <ArrowUpRight className="size-4 transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" />
           </Link>
           <a href={waLink(l(person.waHello))} target="_blank" rel="noopener noreferrer" className={ghostBtn}>
-            <WhatsAppIcon /> <RollText>{l(cta.secondary)}</RollText>
+            <WhatsAppIcon /> <DecodeText>{l(cta.secondary)}</DecodeText>
           </a>
         </div>
       </div>
