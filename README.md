@@ -29,6 +29,28 @@ The package.json identifies this project as ahmed-elkhateeb-portfolio. The older
 
 **Core stack:** Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · Motion
 
+## 🪪 Contact card · بطاقة التواصل
+
+```text
+┌──────────────────────────────────────────────────────────────────────┐
+│  ahmed@portfolio:~$ whoami                                            │
+│  Ahmed Elkhateeb                                                       │
+│  Computer & Software Engineer · Saudi Arabia                          │
+├──────────────────────────────────────────────────────────────────────┤
+│  portfolio  https://ahmedelkhateeb-tech.vercel.app/                   │
+│  email      a7mdel5taeeb@gmail.com                                    │
+│  phone      +966 56 422 7074                                          │
+│  whatsapp   https://wa.me/966564227074                                │
+│  github     https://github.com/a7mdel5taeeb-eng                       │
+├──────────────────────────────────────────────────────────────────────┤
+│  focus      Software · Web · AI Education · IT Systems                │
+│  status     Open to new conversations                                 │
+└──────────────────────────────────────────────────────────────────────┘
+```
+
+> Native Markdown “business card” — intentionally text-only, so it stays crisp,
+> copyable, accessible, and readable in every GitHub theme.
+
 ## 🎨 Design system & content
 
 The site uses a calm editorial design: warm paper background, IBM Plex / Inter Tight type (IBM Plex Sans Arabic for Arabic), hairline cards, word-by-word title reveals, dot-matrix section animations, sticky stacking cards, a magnetic cursor and a once-per-visit intro. Light by default, with a dark theme and full English/Arabic (RTL) support.
