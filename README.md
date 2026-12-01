@@ -1,6 +1,6 @@
 <div align="center">
 
-![Ahmed Elkhateeb — turning ideas into real solutions](docs/brand-banner.svg)
+![Ahmed Elkhateeb — turning ideas into real solutions](docs/tech-banner.gif)
 
 # Ahmed Elkhateeb
 
@@ -18,6 +18,27 @@ Software · Web · AI Education · IT Systems
 A bilingual personal portfolio bringing together Ahmed's work across software, education and IT infrastructure. Built for people looking for a practical partner who understands the code, the systems behind it and the people using them.
 
 > **أحمد الخطيب** — مهندس حاسب وبرمجيات يحوّل الأفكار إلى حلول حقيقية في البرمجيات والتعليم وأنظمة التقنية.
+
+## About Ahmed
+
+Based in Saudi Arabia, Ahmed brings together software development, technology education and practical IT support. His portfolio traces his career in technology back to 2007 and describes his role as Head of Computer Department at Dunia Al-Ajial International Schools.
+
+### Areas of work
+
+- **Software & web:** websites, web applications and practical tools.
+- **Education:** computer science, programming, digital skills and AI education.
+- **IT systems:** technical support, maintenance, networking and technology consultation.
+
+### Experience
+
+| Period | Role | Organization |
+|:--|:--|:--|
+| 2023–present | Head of Computer Department | Dunia Al-Ajial International Schools |
+| 2016–2023 | Sales & Technical Support | ECS Distribution |
+| 2014–2016 | Technical Support & Marketing | Egos Co. |
+| 2007–2014 | Technical Support & Design | Amici Group / Pronto Co. |
+
+Ahmed works in Arabic and English. His portfolio lists CCNA, IT Essentials and ICDL among his credentials; see the [profile](https://ahmedelkhateeb-tech.vercel.app/notes) for more details.
 
 ### Explore
 
