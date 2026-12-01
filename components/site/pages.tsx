@@ -20,6 +20,7 @@ import { DisciplineCover } from "./stacking"
 import { useSaudiTime } from "./hero-visual"
 import { SpotlightCard } from "@/components/ui/card"
 import { Reveal } from "@/components/ui/reveal"
+import { DecodeText } from "@/components/ui/premium"
 import { Tag } from "@/components/ui/tag"
 import { GitHubIcon } from "@/components/brand/icons"
 import { useLanguage } from "@/components/language-provider"
@@ -114,8 +115,8 @@ export function DisciplinesPage() {
                             <span className="font-mono text-[11px] text-muted-foreground">
                               {String(index + 1).padStart(2, "0")} / {String(disciplines.length).padStart(2, "0")}
                             </span>
-                            <Link href="/contact" className="inline-flex items-center gap-1 text-sm text-foreground/70 transition-colors hover:text-foreground">
-                              {l(disciplinesHead.discuss)} <ArrowUpRight className="size-4 rtl:-scale-x-100" />
+                            <Link href="/contact" className="group inline-flex items-center gap-1 text-sm text-foreground/70 transition-colors hover:text-foreground">
+                              <DecodeText>{l(disciplinesHead.discuss)}</DecodeText> <ArrowUpRight className="size-4 rtl:-scale-x-100" />
                             </Link>
                           </div>
                         </div>
@@ -134,8 +135,8 @@ export function DisciplinesPage() {
                 <p className="eyebrow">{l(p.noteTitle)}</p>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{l(p.noteText)}</p>
               </div>
-              <a href={contact.github} target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center gap-2 rounded-full border border-border px-5 py-3 text-sm font-medium transition-colors hover:border-foreground/25">
-                <GitHubIcon /> {l(p.noteLink)} <ArrowUpRight className="size-4 rtl:-scale-x-100" />
+              <a href={contact.github} target="_blank" rel="noopener noreferrer" className="group inline-flex shrink-0 items-center gap-2 rounded-full border border-border px-5 py-3 text-sm font-medium transition-colors hover:border-foreground/25">
+                <GitHubIcon /> <DecodeText>{l(p.noteLink)}</DecodeText> <ArrowUpRight className="size-4 rtl:-scale-x-100" />
               </a>
             </div>
           </Reveal>
@@ -373,7 +374,7 @@ export function ContactPage({ portrait }: { portrait?: string }) {
           </div>
           <div className="mt-10">
             <Link href="/projects" className={cn(primaryBtn, "px-6 py-3 text-sm")}>
-              {l(disciplinesHead.all)} <ArrowUpRight className="size-4 rtl:-scale-x-100" />
+              <DecodeText>{l(disciplinesHead.all)}</DecodeText> <ArrowUpRight className="size-4 rtl:-scale-x-100" />
             </Link>
           </div>
         </div>

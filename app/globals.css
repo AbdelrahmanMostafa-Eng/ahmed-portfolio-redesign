@@ -383,28 +383,41 @@ html.lenis body { height: auto; }
 }
 .dark .grain { opacity: 0.06; }
 
-/* Rolling label on hover (parent needs .group) */
-.roll {
+/* Digital decode on hover (see DecodeText) */
+.decode {
   position: relative;
-  display: inline-flex;
-  overflow: hidden;
-  vertical-align: top;
-  padding-block: 0.18em;
-  margin-block: -0.18em;
+  display: inline-block;
+  white-space: nowrap;
 }
-.roll > span {
-  display: block;
-  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-}
-.roll > span + span {
+.decode.is-decoding > .decode-base { color: transparent; }
+.decode-fx {
   position: absolute;
-  inset: 0.18em 0 auto 0;
-  transform: translateY(120%);
+  inset: 0;
+  white-space: nowrap;
+  pointer-events: none;
+  text-shadow: 0.06em 0 rgb(0 190 255 / 0.5), -0.06em 0 rgb(255 50 90 / 0.4);
 }
-.group:hover .roll > span:first-child,
-.group:focus-visible .roll > span:first-child { transform: translateY(-120%); }
-.group:hover .roll > span + span,
-.group:focus-visible .roll > span + span { transform: translateY(0); }
+.decode-noise {
+  font-family: var(--font-mono);
+  font-size: 0.8em;
+  letter-spacing: 0;
+  opacity: 0.8;
+}
+html[lang="ar"] .decode-noise { font-size: 1em; }
+.decode-caret {
+  display: inline-block;
+  width: 0.36em;
+  height: 0.95em;
+  margin-inline-start: 0.04em;
+  vertical-align: -0.12em;
+  background: currentColor;
+  opacity: 0.85;
+  animation: caret-blink 0.18s steps(2, jump-none) infinite;
+}
+@keyframes caret-blink {
+  0% { opacity: 0.85; }
+  100% { opacity: 0.1; }
+}
 
 /* Hero portrait: curtain lifts, photo settles */
 @keyframes curtain-up { from { transform: translateY(0); } to { transform: translateY(-101%); } }

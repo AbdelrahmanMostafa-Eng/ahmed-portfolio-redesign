@@ -23,15 +23,82 @@ export function SmoothScroll() {
   return null
 }
 
+const GLYPHS_LATIN = "01<>/\\[]{}#_=+*%$&?:;ABCDEFX"
+const GLYPHS_ARABIC = "ابتثجحخدذرزسشصضطظعغفقكلمنهوي٠١"
+const hasArabic = (s: string) => /[\u0600-\u06FF]/.test(s)
+
 /**
- * Label that rolls up on hover: the text slides out and an identical copy
- * slides in from below. The parent needs the `group` class.
+ * Digital "decode" on hover: the label breaks into code glyphs, then resolves
+ * back into the word from its first letter to its last, with a block cursor
+ * and a faint RGB split. Fires when the closest `.group` ancestor (or the
+ * label itself) is hovered or focused. The real text stays in the DOM, so
+ * layout never shifts and screen readers read it normally.
  */
-export function RollText({ children, className }: { children: React.ReactNode; className?: string }) {
+export function DecodeText({ children, className }: { children: string; className?: string }) {
+  const ref = React.useRef<HTMLSpanElement>(null)
+  const [frame, setFrame] = React.useState<{ done: string; noise: string } | null>(null)
+
+  React.useEffect(() => {
+    const el = ref.current
+    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return
+    const host = (el.closest(".group") as HTMLElement | null) ?? el
+    const chars = Array.from(children)
+    const pool = hasArabic(children) ? GLYPHS_ARABIC : GLYPHS_LATIN
+    const pick = () => pool[Math.floor(Math.random() * pool.length)]
+    const SCRAMBLE = 110
+    const total = Math.min(720, 320 + chars.length * 26)
+    let raf = 0
+    let start = 0
+    let last = 0
+
+    const tick = (t: number) => {
+      if (!start) start = t
+      const e = t - start
+      if (e >= total) {
+        setFrame(null)
+        raf = 0
+        return
+      }
+      if (t - last >= 45) {
+        last = t
+        const p = Math.max(0, (e - SCRAMBLE) / (total - SCRAMBLE))
+        const k = Math.floor(p * chars.length)
+        setFrame({
+          done: chars.slice(0, k).join(""),
+          noise: chars
+            .slice(k)
+            .map((c) => (c === " " ? " " : pick()))
+            .join(""),
+        })
+      }
+      raf = requestAnimationFrame(tick)
+    }
+    const run = () => {
+      if (raf) return
+      start = 0
+      last = 0
+      raf = requestAnimationFrame(tick)
+    }
+    host.addEventListener("mouseenter", run)
+    host.addEventListener("focusin", run)
+    return () => {
+      cancelAnimationFrame(raf)
+      setFrame(null)
+      host.removeEventListener("mouseenter", run)
+      host.removeEventListener("focusin", run)
+    }
+  }, [children])
+
   return (
-    <span className={cn("roll", className)}>
-      <span>{children}</span>
-      <span aria-hidden>{children}</span>
+    <span ref={ref} className={cn("decode", frame && "is-decoding", className)}>
+      <span className="decode-base">{children}</span>
+      {frame && (
+        <span aria-hidden className="decode-fx">
+          {frame.done}
+          <span className="decode-noise">{frame.noise}</span>
+          <span className="decode-caret" />
+        </span>
+      )}
     </span>
   )
 }
