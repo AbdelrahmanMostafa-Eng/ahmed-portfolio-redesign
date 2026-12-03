@@ -441,3 +441,37 @@ html[data-intro="playing"] .hero-photo-img { animation-play-state: paused; }
   background-clip: text;
   color: transparent;
 }
+
+/* Eased fade between the page and the black cinematic section (no hard edge, no grey band). */
+.fade-to-black {
+  background: linear-gradient(
+    to bottom,
+    rgb(4 3 1 / 0) 0%,
+    rgb(4 3 1 / 0.03) 10%,
+    rgb(4 3 1 / 0.1) 21%,
+    rgb(4 3 1 / 0.22) 32%,
+    rgb(4 3 1 / 0.38) 44%,
+    rgb(4 3 1 / 0.56) 56%,
+    rgb(4 3 1 / 0.73) 68%,
+    rgb(4 3 1 / 0.87) 80%,
+    rgb(4 3 1 / 0.96) 91%,
+    #040301 100%
+  );
+}
+.fade-from-black {
+  background: linear-gradient(
+    to top,
+    rgb(4 3 1 / 0) 0%,
+    rgb(4 3 1 / 0.03) 10%,
+    rgb(4 3 1 / 0.1) 21%,
+    rgb(4 3 1 / 0.22) 32%,
+    rgb(4 3 1 / 0.38) 44%,
+    rgb(4 3 1 / 0.56) 56%,
+    rgb(4 3 1 / 0.73) 68%,
+    rgb(4 3 1 / 0.87) 80%,
+    rgb(4 3 1 / 0.96) 91%,
+    #040301 100%
+  );
+}
+/* The section after the fade should not start with a hairline. */
+#choice + section { border-top-color: transparent; }

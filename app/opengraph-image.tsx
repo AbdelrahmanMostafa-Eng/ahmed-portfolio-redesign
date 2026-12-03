@@ -45,7 +45,9 @@ export default async function OpenGraphImage() {
         />
         <div style={{ display: "flex", flexDirection: "column", justifyContent: "space-between", padding: "72px 0 64px 80px", width: 700 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
-            <div style={{ display: "flex", alignItems: "center", justifyContent: "center", width: 46, height: 46, borderRadius: 12, background: ink, color: "#f5f4f0", fontSize: 22 }}>ae</div>
+            <svg width="44" height="44" viewBox="0 0 24 24">
+              <path fillRule="evenodd" fill="#26262b" d="M8 0H24V6.4H12V8.8H22.5V15.2H12V17.6H24V24H0Z M5 17.6H10.2L7.6 10.6Z" />
+            </svg>
             <div style={{ display: "flex", fontFamily: "Mono", fontSize: 15, letterSpacing: 3, color: muted }}>COMPUTER & SOFTWARE ENGINEER — SAUDI ARABIA</div>
           </div>
           <div style={{ display: "flex", flexDirection: "column" }}>

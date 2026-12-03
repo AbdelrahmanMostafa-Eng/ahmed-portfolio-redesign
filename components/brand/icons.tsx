@@ -18,19 +18,13 @@ export function GitHubIcon({ className }: IconProps) {
   )
 }
 
-/** Monogram mark: "ae" set in light display type inside a hairline square. */
+/** Brand mark: the "AE" monogram — an A's slanted leg and counter fused with an E. */
+export const MARK_PATH = "M8 0H24V6.4H12V8.8H22.5V15.2H12V17.6H24V24H0Z M5 17.6H10.2L7.6 10.6Z"
+
 export function Monogram({ className }: IconProps) {
   return (
-    <span
-      aria-hidden
-      dir="ltr"
-      className={cn(
-        "relative grid size-8 place-items-center rounded-[0.55rem] bg-foreground font-display text-[0.95rem] font-normal tracking-[-0.04em] text-background",
-        className,
-      )}
-    >
-      ae
-      <span className="absolute bottom-[7px] right-[6px] size-[3px] rounded-full bg-ember-400" />
-    </span>
+    <svg viewBox="0 0 24 24" aria-hidden className={cn("size-[30px] shrink-0 text-[#26262b] dark:text-foreground", className)}>
+      <path fillRule="evenodd" fill="currentColor" d={MARK_PATH} />
+    </svg>
   )
 }

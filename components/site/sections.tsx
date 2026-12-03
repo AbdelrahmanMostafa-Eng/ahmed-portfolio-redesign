@@ -24,7 +24,7 @@ import { HeroTitle, Lines, SectionTitle } from "./text-anim"
 import { HeroVisual } from "./hero-visual"
 import { PixelAnim, type PixelScene } from "./pixel-anim"
 import { StackingDisciplines } from "./stacking"
-import { CodeLens } from "./code-lens"
+import { SandPhoto } from "./sand-photo"
 import { FaqList } from "./faq"
 import { Reveal } from "@/components/ui/reveal"
 import { CountUp, Parallax, DecodeText } from "@/components/ui/premium"
@@ -366,7 +366,10 @@ export function ChoiceSection({ matrix }: { matrix?: string }) {
   }, [])
   if (!matrix) return null
   return (
-    <section id="choice" className="relative overflow-hidden bg-[#040301] text-white" data-gradient-bar>
+    <section id="choice" className="relative text-white" data-gradient-bar>
+      {/* Soft fade from the page into black (and back out below), instead of a hard edge. */}
+      <div aria-hidden className="fade-to-black h-28 md:h-44" />
+      <div className="relative overflow-hidden bg-[#040301]">
       {/* Photo: full height on the end side for desktop, on top for phones. The photo's own background is this exact black. */}
       <Parallax
         className="relative aspect-[4/3] w-full md:absolute md:inset-y-0 md:end-0 md:aspect-auto md:w-[60%]"
@@ -390,7 +393,7 @@ export function ChoiceSection({ matrix }: { matrix?: string }) {
         }
       >
         <Image src={matrix} alt={l(choice.alt)} fill sizes="(min-width: 768px) 60vw, 100vw" className="object-cover object-[50%_35%]" />
-        <CodeLens src={matrix} onInteract={() => setDecoded(true)} />
+        <SandPhoto src={matrix} onInteract={() => setDecoded(true)} />
       </Parallax>
       <div
         className={cn(
@@ -404,7 +407,7 @@ export function ChoiceSection({ matrix }: { matrix?: string }) {
       <div className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-[#040301] to-transparent" />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#040301] to-transparent" />
 
-      <div className="relative z-10 mx-auto max-w-6xl px-6 pb-24 md:px-12 md:py-36">
+      <div className="relative z-10 mx-auto max-w-6xl px-6 pb-20 md:px-12 md:py-32">
         <div className="pt-2 md:max-w-[46%] md:pt-0">
           <span className="inline-flex items-center gap-2 rounded-full bg-white/[0.07] px-3 py-1 font-mono text-[10.5px] uppercase tracking-[0.16em] text-white/60">{l(choice.tag)}</span>
           <SectionTitle key={l(choice.title)} className="mt-6 font-display text-4xl font-light leading-[1.05] tracking-tight [--foreground:#f5f4f0] md:text-5xl">
@@ -437,6 +440,8 @@ export function ChoiceSection({ matrix }: { matrix?: string }) {
           </Link>
         </div>
       </div>
+      </div>
+      <div aria-hidden className="fade-from-black h-28 md:h-44" />
     </section>
   )
 }
