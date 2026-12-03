@@ -27,7 +27,7 @@ export default function HomePage() {
     telephone: contact.phone,
     sameAs: [contact.github],
     knowsLanguage: ["Arabic", "English"],
-    hasCredential: ["CCNA", "IT Essentials", "ICDL"],
+    hasCredential: ["CCNA", "IT Essentials", "MCSA"],
     worksFor: { "@type": "EducationalOrganization", name: "Dunia Al-Ajial International Schools" },
     address: { "@type": "PostalAddress", addressCountry: "SA" },
     ...(media.portrait ? { image: media.portrait } : {}),

@@ -40,7 +40,7 @@ Based in Saudi Arabia, Ahmed brings together software development, technology ed
 | 2014–2016 | Technical Support & Marketing | Egos Co. |
 | 2007–2014 | Technical Support & Design | Amici Group / Pronto Co. |
 
-Ahmed works in Arabic and English. His portfolio lists CCNA, IT Essentials and ICDL among his credentials; see the [profile](https://ahmedelkhateeb-tech.vercel.app/notes) for more details.
+Ahmed works in Arabic and English. His portfolio lists CCNA, IT Essentials and MCSA among his credentials; see the [profile](https://ahmedelkhateeb-tech.vercel.app/notes) for more details.
 
 ### Explore
 

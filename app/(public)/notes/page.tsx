@@ -5,7 +5,7 @@ import { getMedia } from "@/lib/media"
 
 export const metadata: Metadata = {
   title: "Profile",
-  description: "Ahmed Elkhateeb’s credentials (CCNA, IT Essentials, ICDL), languages and working principles.",
+  description: "Ahmed Elkhateeb’s credentials (CCNA, IT Essentials, MCSA), languages and working principles.",
 }
 
 export default function NotesPage() {
