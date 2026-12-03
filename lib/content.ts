@@ -83,13 +83,13 @@ export const marquee = {
   rowB: [
     b("CCNA", "CCNA"),
     b("IT Essentials", "IT Essentials"),
-    b("ICDL", "ICDL"),
+    b("MCSA", "MCSA"),
     b("Windows Environments", "بيئات Windows"),
     b("Hardware Diagnostics", "تشخيص الأعطال"),
     b("Local Area Networks", "الشبكات المحلية"),
     b("Troubleshooting", "حل المشكلات"),
     b("User Support", "دعم المستخدمين"),
-    b("Digital Literacy", "المهارات الرقمية"),
+    b("Windows Server", "Windows Server"),
     b("Hands-on Learning", "التعلم التطبيقي"),
   ],
 }
@@ -347,8 +347,8 @@ export const credentialsHead = {
   tag: b("Credentials", "الشهادات"),
   title: b("Certified foundations.", "أسس معتمدة."),
   description: b(
-    "Industry-recognised credentials in networking, computer systems and digital literacy.",
-    "شهادات معترف بها في الشبكات وأنظمة الحاسب والمهارات الرقمية.",
+    "Industry-recognised credentials in networking, computer systems and Microsoft server infrastructure.",
+    "شهادات معترف بها في الشبكات وأنظمة الحاسب والبنية التحتية لخوادم Microsoft.",
   ),
 }
 
@@ -366,10 +366,14 @@ export const credentials = [
     items: [b("PC hardware and assembly", "مكونات الحاسب وتجميعه"), b("Operating systems", "أنظمة التشغيل"), b("Preventive maintenance", "الصيانة الوقائية")],
   },
   {
-    name: "ICDL",
-    label: b("Digital literacy", "المهارات الرقمية"),
-    note: b("International digital skills certification", "الشهادة الدولية للمهارات الرقمية"),
-    items: [b("Computer and online essentials", "أساسيات الحاسب والإنترنت"), b("Documents, spreadsheets and presentations", "المستندات والجداول والعروض"), b("Safe, productive computing", "استخدام آمن ومنتج للحاسب")],
+    name: "MCSA",
+    label: b("Microsoft systems", "أنظمة Microsoft"),
+    note: b("Microsoft Certified Solutions Associate", "مشارك حلول معتمد من Microsoft"),
+    items: [
+      b("Windows Server installation and administration", "تثبيت خوادم Windows Server وإدارتها"),
+      b("Active Directory, users and permissions", "Active Directory والمستخدمون والصلاحيات"),
+      b("Network services and server infrastructure", "خدمات الشبكة والبنية التحتية للخوادم"),
+    ],
   },
 ]
 
