@@ -157,7 +157,18 @@ export function CountUp({ value, suffix = "", delay = 0 }: { value: number; suff
 }
 
 /** Moves its child slightly slower than the page for a sense of depth. */
-export function Parallax({ children, className, amount = 8 }: { children: React.ReactNode; className?: string; amount?: number }) {
+export function Parallax({
+  children,
+  className,
+  amount = 8,
+  overlay,
+}: {
+  children: React.ReactNode
+  className?: string
+  amount?: number
+  /** Rendered on top, inside the clipped box, without the parallax movement. */
+  overlay?: React.ReactNode
+}) {
   const ref = React.useRef<HTMLDivElement>(null)
   const reduced = useReducedMotion()
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] })
@@ -167,6 +178,7 @@ export function Parallax({ children, className, amount = 8 }: { children: React.
       <motion.div className="absolute inset-x-0" style={{ top: `-${amount}%`, bottom: `-${amount}%`, y: reduced ? 0 : y }}>
         {children}
       </motion.div>
+      {overlay}
     </div>
   )
 }

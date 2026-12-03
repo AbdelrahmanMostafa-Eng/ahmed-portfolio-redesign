@@ -24,6 +24,7 @@ import { HeroTitle, Lines, SectionTitle } from "./text-anim"
 import { HeroVisual } from "./hero-visual"
 import { PixelAnim, type PixelScene } from "./pixel-anim"
 import { StackingDisciplines } from "./stacking"
+import { CodeLens } from "./code-lens"
 import { FaqList } from "./faq"
 import { Reveal } from "@/components/ui/reveal"
 import { CountUp, Parallax, DecodeText } from "@/components/ui/premium"
@@ -356,12 +357,40 @@ function Capsule({ tone }: { tone: keyof typeof CAPSULE }) {
 
 export function ChoiceSection({ matrix }: { matrix?: string }) {
   const { l, isAr } = useLanguage()
+  const [decoded, setDecoded] = React.useState(false)
+  const [touch, setTouch] = React.useState(false)
+  const [motionOk, setMotionOk] = React.useState(false)
+  React.useEffect(() => {
+    setTouch(!window.matchMedia("(pointer: fine)").matches)
+    setMotionOk(!window.matchMedia("(prefers-reduced-motion: reduce)").matches)
+  }, [])
   if (!matrix) return null
   return (
     <section id="choice" className="relative overflow-hidden bg-[#040301] text-white" data-gradient-bar>
       {/* Photo: full height on the end side for desktop, on top for phones. The photo's own background is this exact black. */}
-      <Parallax className="relative aspect-[4/3] w-full md:absolute md:inset-y-0 md:end-0 md:aspect-auto md:w-[60%]" amount={6}>
+      <Parallax
+        className="relative aspect-[4/3] w-full md:absolute md:inset-y-0 md:end-0 md:aspect-auto md:w-[60%]"
+        amount={6}
+        overlay={
+          motionOk && (
+            <div
+              aria-hidden
+              className={cn(
+                "pointer-events-none absolute end-5 top-5 z-10 flex items-center gap-2.5 rounded-full border border-white/15 bg-black/40 px-3.5 py-2 font-mono text-[10.5px] uppercase tracking-[0.16em] text-white/70 backdrop-blur-md transition-[opacity,transform] duration-700 md:end-10 md:top-28",
+                decoded ? "-translate-y-2 opacity-0" : "opacity-100",
+              )}
+            >
+              <span className="relative grid size-3 place-items-center">
+                <span className="absolute size-3 animate-ping rounded-full bg-ember-400/40" />
+                <span className="size-1.5 rounded-full bg-ember-400" />
+              </span>
+              {l(touch ? choice.hintTouch : choice.hintHover)}
+            </div>
+          )
+        }
+      >
         <Image src={matrix} alt={l(choice.alt)} fill sizes="(min-width: 768px) 60vw, 100vw" className="object-cover object-[50%_35%]" />
+        <CodeLens src={matrix} onInteract={() => setDecoded(true)} />
       </Parallax>
       <div
         className={cn(

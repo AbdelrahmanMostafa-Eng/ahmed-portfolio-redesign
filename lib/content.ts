@@ -256,6 +256,8 @@ export const choice = {
     },
   ] as const,
   cta: b("Take the first step", "اتخذ الخطوة الأولى"),
+  hintHover: b("Hover to decode", "مرّر المؤشر لفك الشيفرة"),
+  hintTouch: b("Touch to decode", "المس الصورة لفك الشيفرة"),
   alt: b("Ahmed Elkhateeb holding out a red pill and a blue pill", "أحمد الخطيب يمدّ يديه بحبة حمراء وأخرى زرقاء"),
 }
 
