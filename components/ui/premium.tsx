@@ -18,7 +18,13 @@ export function SmoothScroll() {
       anchors: { offset: -88 },
       stopInertiaOnNavigate: true,
     })
-    return () => lenis.destroy()
+    // Shared so other controls (e.g. the floating back-to-top button) can glide with it.
+    const w = window as unknown as { __lenis?: Lenis }
+    w.__lenis = lenis
+    return () => {
+      if (w.__lenis === lenis) delete w.__lenis
+      lenis.destroy()
+    }
   }, [])
   return null
 }

@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { ArrowUp, ArrowUpRight, Mail, Phone } from "lucide-react"
+import { ArrowUpRight, Mail, Phone } from "lucide-react"
 import { Wordmark } from "./header"
 import { GitHubIcon, WhatsAppIcon } from "@/components/brand/icons"
 import { useLanguage } from "@/components/language-provider"
@@ -116,9 +116,6 @@ export function Footer() {
           </p>
           <div className="flex items-center gap-6">
             <p className="text-xs text-muted-foreground">{l(footer.tagline)}</p>
-            <a href="#top" className="inline-flex items-center gap-1.5 text-xs text-muted-foreground transition-colors hover:text-foreground">
-              {l(footer.top)} <ArrowUp className="size-3.5" />
-            </a>
           </div>
         </div>
       </div>
