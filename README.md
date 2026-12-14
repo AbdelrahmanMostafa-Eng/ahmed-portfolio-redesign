@@ -1,147 +1,135 @@
 <div align="center">
 
-![AHMED ELKHATEEB branded repository banner](docs/brand-banner.svg)
+![Ahmed Elkhateeb — turning ideas into real solutions](docs/tech-banner.gif)
 
-# AHMED ELKHATEEB
+# Ahmed Elkhateeb
 
-**Software Engineering · IT · AI Education**
+[![Typing introduction: Ahmed Elkhateeb, Computer and Software Engineer](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I%27m+Ahmed+Elkhateeb;Computer+%26+Software+Engineer;Software+%7C+AI+Education+%7C+IT+Systems;Turning+ideas+into+real+solutions)](https://ahmedelkhateeb-tech.vercel.app/)
 
-![Repository](https://img.shields.io/badge/Repository-Private-243d50?style=flat-square) ![Docs](https://img.shields.io/badge/Documentation-Updated-158caa?style=flat-square) ![Source](https://img.shields.io/badge/Source-GitHub-3b5366?style=flat-square)
+**Computer & Software Engineer**  
+Software · Web · AI Education · IT Systems
 
-[**Repository overview ↗**](https://github.com/a7mdel5taeeb-eng/ahmedelkhateeb-tech) · [**Architecture ↓**](#-architecture-at-a-glance) · [**Project notes ↓**](#-original-project-documentation)
+[Explore the portfolio ↗](https://ahmedelkhateeb-tech.vercel.app/) &nbsp; · &nbsp; [Get in touch](mailto:a7mdel5taeeb@gmail.com) &nbsp; · &nbsp; [GitHub](https://github.com/a7mdel5taeeb-eng)
 
 </div>
 
 ---
 
-## ✨ Overview · نبذة عن المشروع
+## The portfolio
 
-**Private portfolio project**
+A bilingual personal portfolio bringing together Ahmed's work across software, education and IT infrastructure. Built for people looking for a practical partner who understands the code, the systems behind it and the people using them.
 
-The package.json identifies this project as ahmed-elkhateeb-portfolio. The older README's EinCode and Code Forge references appear to be leftover template text, so they should not be used as the project name.
+> **أحمد الخطيب** — مهندس حاسب وبرمجيات يحوّل الأفكار إلى حلول حقيقية في البرمجيات والتعليم وأنظمة التقنية.
 
-| | Focus area |
-|:--:|:--|
-| 🧭 | Professional identity |
-| 🧩 | Reusable components |
-| 🌐 | Next.js pages |
-| ⚙️ | Personal portfolio |
+## About Ahmed
 
-**Core stack:** Next.js 16 · React 19 · TypeScript · Tailwind
+Based in Saudi Arabia, Ahmed brings together software development, technology education and practical IT support. His portfolio traces his career in technology back to 2007 and describes his role as Head of Computer Department at Dunia Al-Ajial International Schools.
 
-## 🧠 Architecture at a glance
+### Areas of work
 
-```mermaid
-flowchart LR
-    P0["Visitors"]
-    P1["Next.js App Router"]
-    P2["Portfolio interface"]
-    P0 --> P1
-    P1 --> P2
-    style P0 fill:#153f57,color:#fff,stroke:#4bcce9,stroke-width:2px
+- **Software & web:** websites, web applications and practical tools.
+- **Education:** computer science, programming, digital skills and AI education.
+- **IT systems:** technical support, maintenance, networking and technology consultation.
+
+### Experience
+
+| Period | Role | Organization |
+|:--|:--|:--|
+| 2023–present | Head of Computer Department | Dunia Al-Ajial International Schools |
+| 2016–2023 | Sales & Technical Support | ECS Distribution |
+| 2014–2016 | Technical Support & Marketing | Egos Co. |
+| 2007–2014 | Technical Support & Design | Amici Group / Pronto Co. |
+
+Ahmed works in Arabic and English. His portfolio lists CCNA, IT Essentials and MCSA among his credentials; see the [profile](https://ahmedelkhateeb-tech.vercel.app/notes) for more details.
+
+### Explore
+
+| | |
+|:--|:--|
+| **[Disciplines](https://ahmedelkhateeb-tech.vercel.app/projects)** | Software and web, AI education, digital learning, and IT systems |
+| **[Experience](https://ahmedelkhateeb-tech.vercel.app/workbench)** | A career in technology, education and support since 2007 |
+| **[Profile](https://ahmedelkhateeb-tech.vercel.app/notes)** | Credentials, languages and working principles |
+| **[Contact](https://ahmedelkhateeb-tech.vercel.app/contact)** | Direct ways to start a conversation |
+
+## At a glance
+
+- **English and Arabic** content with right-to-left support.
+- **Light and dark themes**, responsive layouts and reduced-motion considerations.
+- An editorial visual language with portrait photography, subtle motion and interactive details.
+- Built with **Next.js 16**, **React 19**, **TypeScript**, **Tailwind CSS 4** and **Motion**.
+
+## Keep building
+
+![Animated snake moving through a decorative green contribution-style grid](docs/contribution-snake.gif)
+
+*An illustrated contribution-style animation; the squares do not represent actual GitHub activity.*
+
+## Contact card
+
+```text
+ahmed@portfolio:~$ whoami
+
+  AHMED ELKHATEEB
+  Computer & Software Engineer
+  Saudi Arabia
+
+  WEB       ahmedelkhateeb-tech.vercel.app
+  EMAIL     a7mdel5taeeb@gmail.com
+  PHONE     +966 56 422 7074
+  GITHUB    github.com/a7mdel5taeeb-eng
+
+  Software  /  Web  /  AI Education  /  IT Systems
 ```
 
-*Conceptual project map — not a claim of production deployment or complete infrastructure.*
+[Website](https://ahmedelkhateeb-tech.vercel.app/) · [Email](mailto:a7mdel5taeeb@gmail.com) · [WhatsApp](https://wa.me/966564227074) · [GitHub](https://github.com/a7mdel5taeeb-eng)
 
-## 📂 Repository map
+## Run locally
 
-`app/` · `components/` · `public/` · `styles/` · `package.json`
+Use Node.js **20.9 or later** and [pnpm](https://pnpm.io/).
 
-## 🛡️ Working principles
-
-- Preserve existing working functionality and keep application changes separate from documentation updates.
-- Run the relevant project checks before merging application changes.
-- Do not commit credentials, private customer/school data, or local environment files.
-- Validate bilingual layouts, accessibility and mobile behavior where applicable.
-
----
-
-## 📚 Original project documentation
-
-The established README content below is intentionally preserved, including the project's setup instructions, detailed notes, and historical checkpoints.
-
----
-
-# EinCode
-
-A modern, minimal code editor / playground built with Next.js, React and Radix UI.
-
-Version: `0.1.1`
-
-## What the project does
-
-Code Forge is a lightweight, opinionated editor UI and playground intended for experimenting with editor-like components and small developer tools. It demonstrates a modern stack including Next.js 16, React 19, TypeScript, Tailwind CSS and Radix UI primitives.
-
-### Why this is useful
-
-- Fast developer playground to prototype editor UX and integrations.
-- Collection of reusable UI components (see `components/`).
-- Up-to-date with Next.js 16 and React 19 modern patterns (app router, server components).
-
-#### Key features
-
-- App shell and layout in `app/`
-- Reusable UI primitives under `components/` (cursor glow, header, footer, workbench, etc.)
-- Styling with Tailwind CSS and global styles in `styles/` and `app/globals.css`
-- TypeScript-first codebase
-
-##### Getting started
-
-Prerequisites
-
-- Node.js 18 or newer
-- pnpm (recommended) — install from <https://pnpm.io/>
-
-Quick start
-
-\`\`\`bash
-# install dependencies
+```bash
+git clone https://github.com/a7mdel5taeeb-eng/ENG-AHMED.ELKHATEEB-Portfolio.git
+cd ENG-AHMED.ELKHATEEB-Portfolio
 pnpm install
-
-# run development server
 pnpm dev
-\`\`\`
+```
 
-Available scripts
+Open [localhost:3000](http://localhost:3000).
 
-- `pnpm dev` — runs `next dev` (development server)
-- `pnpm build` — runs `next build` (production build)
-- `pnpm start` — runs `next start` (serve built app)
-- `pnpm lint` — run `eslint .`
+| Command | Purpose |
+|:--|:--|
+| `pnpm dev` | Start the development server |
+| `pnpm build` | Create a production build |
+| `pnpm start` | Serve the production build |
+| `pnpm lint` | Run the configured lint command |
+| `pnpm analyze` | Run Next.js experimental bundle analysis |
 
-Building for production
+## Project map
 
-\`\`\`bash
-pnpm build
-pnpm start
-\`\`\`
+```text
+app/                 Routes, global styles and metadata
+components/site/     Portfolio sections and page components
+components/          Shared components and providers
+lib/content.ts       English and Arabic copy and contact details
+public/images/       Portfolio photography
+assets/              Source assets, including the Open Graph portrait
+docs/                Repository documentation and banner
+```
 
-Project layout (high level)
+The site copy lives in `lib/content.ts`; design tokens and global styles live in `app/globals.css`. The Open Graph image is generated by `app/opengraph-image.tsx`.
 
-- `app/` — Next.js App Router pages and layout
-- `components/` — UI components and small feature pieces
-- `lib/` — utilities and helpers
-- `public/` — static assets
-- `styles/` — global styles and Tailwind CSS entry
+## Working on the project
 
-Where to get help
+Keep English and Arabic content in sync, and check both directions and screen sizes when changing the interface. Respect reduced-motion settings and avoid committing credentials or private client and school information.
 
-- Create an issue: <https://github.com/ehsanghaffar/code-forge/issues>
-- For quick questions, open a discussion or file a concise issue with reproduction steps.
-
-Who maintains this project
-
-- Maintainer: Ehsan Ghaffar — listed as the package author.
-
-Contributing
-
-Contributions are welcome. Open an issue to discuss larger changes, or send a pull request with a focused, well-documented change. Keep changes small and include a description and screenshots (if UI-related).
-
-Notes and next steps
-
-- Consider adding a `CONTRIBUTING.md` and CI badges for build/lint status.
-- If you want, I can add a basic `CONTRIBUTING.md` and a PR template next.
+For a bug or an idea, [open an issue in this repository](https://github.com/a7mdel5taeeb-eng/ENG-AHMED.ELKHATEEB-Portfolio/issues). For a project inquiry, [send Ahmed an email](mailto:a7mdel5taeeb@gmail.com).
 
 ---
 
-If anything in this README should be adjusted (more examples, extra badges, or internal docs links), tell me which parts you want expanded and I'll update it.
+<div align="center">
+
+**Have an idea? Let's make it real.**
+
+[ahmedelkhateeb-tech.vercel.app](https://ahmedelkhateeb-tech.vercel.app/)
+
+</div>
